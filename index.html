@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>جزوه تعاملی اختلالات انعقادی ارثی - جلسه ۱ کورس خون</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap');
+
+    :root {
+      --primary:    #1a237e;
+      --secondary:  #283593;
+      --accent1:    #0277bd;
+      --accent2:    #00838f;
+      --accent3:    #6a1b9a;
+      --accent4:    #ad1457;
+      --accent5:    #e65100;
+      --bg:         #f0f4ff;
+      --card:       #ffffff;
+      --text:       #1a1a2e;
+      --muted:      #546e7a;
+      --border:     #c5cae9;
+      --green:      #1b5e20;
+      --greenlight: #e8f5e9;
+      --redlight:   #ffebee;
+      --red:        #b71c1c;
+      --yellowlight:#fff8e1;
+      --yellow:     #f57f17;
+      --bluelight:  #e3f2fd;
+      --blue:       #0d47a1;
+      --purplelight:#f3e5f5;
+      --purple:     #4a148c;
+      --teallight:  #e0f7fa;
+      --teal:       #006064;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+      font-size: 15px;
+    }
+
+    /* ===== COVER ===== */
+    .cover {
+      background: linear-gradient(135deg, #1a237e 0%, #283593 40%, #0277bd 100%);
+      color: white;
+      text-align: center;
+      padding: 60px 30px 50px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: -80px;
+      width: 300px; height: 300px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; right: -60px;
+      width: 250px; height: 250px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 6px 20px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+    .cover h1 {
+      font-size: 2.4em;
+      font-weight: 800;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .cover h2 {
+      font-size: 1.3em;
+      font-weight: 400;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+    .cover .meta {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .cover .meta-item {
+      background: rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 10px 20px;
+      font-size: 13px;
+    }
+    .cover .meta-item span { display: block; font-weight: 700; font-size: 15px; margin-top: 3px; }
+
+    /* ===== TOC ===== */
+    .toc {
+      background: white;
+      margin: 30px auto;
+      max-width: 900px;
+      border-radius: 16px;
+      padding: 30px 35px;
+      box-shadow: 0 4px 20px rgba(26,35,126,0.08);
+      border-right: 5px solid var(--primary);
+    }
+    .toc h3 {
+      font-size: 1.2em;
+      color: var(--primary);
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .toc ol {
+      padding-right: 20px;
+    }
+    .toc ol li {
+      padding: 5px 0;
+      color: var(--accent1);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .toc ol li a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .toc ol li:hover { color: var(--primary); }
+
+    /* ===== MAIN WRAPPER ===== */
+    .main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ===== SECTION HEADER ===== */
+    .section-header {
+      border-radius: 14px;
+      padding: 18px 25px;
+      margin: 40px 0 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: white;
+      font-size: 1.25em;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+    .section-header .icon {
+      font-size: 1.5em;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      width: 44px; height: 44px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .sh-blue   { background: linear-gradient(135deg, #1565c0, #0288d1); }
+    .sh-purple { background: linear-gradient(135deg, #6a1b9a, #ab47bc); }
+    .sh-teal   { background: linear-gradient(135deg, #00695c, #26a69a); }
+    .sh-red    { background: linear-gradient(135deg, #b71c1c, #ef5350); }
+    .sh-orange { background: linear-gradient(135deg, #e65100, #ff7043); }
+    .sh-green  { background: linear-gradient(135deg, #1b5e20, #43a047); }
+    .sh-indigo { background: linear-gradient(135deg, #283593, #5c6bc0); }
+    .sh-pink   { background: linear-gradient(135deg, #880e4f, #e91e63); }
+    .sh-brown  { background: linear-gradient(135deg, #4e342e, #8d6e63); }
+    .sh-cyan   { background: linear-gradient(135deg, #006064, #00acc1); }
+
+    /* ===== SUBSECTION ===== */
+    .subsection {
+      background: white;
+      border-radius: 12px;
+      padding: 22px 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      border-top: 3px solid transparent;
+    }
+    .sub-blue   { border-top-color: #1565c0; }
+    .sub-purple { border-top-color: #6a1b9a; }
+    .sub-teal   { border-top-color: #00695c; }
+    .sub-red    { border-top-color: #b71c1c; }
+    .sub-orange { border-top-color: #e65100; }
+    .sub-green  { border-top-color: #1b5e20; }
+    .sub-indigo { border-top-color: #283593; }
+    .sub-pink   { border-top-color: #880e4f; }
+    .sub-brown  { border-top-color: #4e342e; }
+    .sub-cyan   { border-top-color: #006064; }
+
+    .subsection h4 {
+      font-size: 1.05em;
+      font-weight: 700;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px dashed var(--border);
+      color: var(--secondary);
+    }
+
+    /* ===== INFO BOX ===== */
+    .infobox {
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+    }
+    .infobox .ib-icon { font-size: 1.3em; flex-shrink: 0; margin-top: 1px; }
+    .ib-blue   { background: var(--bluelight);   border-right: 4px solid #1565c0; color: #0d1b5e; }
+    .ib-green  { background: var(--greenlight);  border-right: 4px solid #2e7d32; color: #1b3a1f; }
+    .ib-red    { background: var(--redlight);    border-right: 4px solid #c62828; color: #5c0000; }
+    .ib-yellow { background: var(--yellowlight); border-right: 4px solid #f9a825; color: #4a2c00; }
+    .ib-purple { background: var(--purplelight); border-right: 4px solid #6a1b9a; color: #2d0048; }
+    .ib-teal   { background: var(--teallight);   border-right: 4px solid #006064; color: #003033; }
+
+    /* ===== LIST STYLES ===== */
+    .list-styled {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0;
+    }
+    .list-styled li {
+      padding: 5px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 14px;
+      border-bottom: 1px dotted #e8eaf6;
+    }
+    .list-styled li:last-child { border-bottom: none; }
+    .list-styled li::before {
+      content: '◈';
+      color: var(--accent1);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .list-styled.green li::before  { color: #2e7d32; }
+    .list-styled.red li::before    { color: #c62828; }
+    .list-styled.purple li::before { color: #6a1b9a; }
+    .list-styled.teal li::before   { color: #006064; }
+    .list-styled.orange li::before { color: #e65100; }
+
+    /* ===== TAGS / PILLS ===== */
+    .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      margin: 2px;
+    }
+    .tag-blue   { background: #e3f2fd; color: #0d47a1; }
+    .tag-red    { background: #ffebee; color: #b71c1c; }
+    .tag-green  { background: #e8f5e9; color: #1b5e20; }
+    .tag-purple { background: #f3e5f5; color: #4a148c; }
+    .tag-orange { background: #fff3e0; color: #e65100; }
+    .tag-teal   { background: #e0f7fa; color: #006064; }
+    .tag-yellow { background: #fff8e1; color: #f57f17; }
+    .tag-pink   { background: #fce4ec; color: #880e4f; }
+
+    /* ===== TABLE ===== */
+    .table-wrap { overflow-x: auto; margin: 16px 0; border-radius: 10px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    table thead tr {
+      background: var(--primary);
+      color: white;
+    }
+    table thead th {
+      padding: 12px 14px;
+      text-align: right;
+      font-weight: 700;
+    }
+    table tbody tr:nth-child(even) { background: #f5f7ff; }
+    table tbody tr:hover { background: #e8eaf6; }
+    table tbody td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #e0e4f8;
+      vertical-align: top;
+    }
+    table tbody tr:last-child td { border-bottom: none; }
+
+    /* ===== HIGHLIGHT BADGE ===== */
+    .hbadge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: linear-gradient(135deg, #fff176, #ffee58);
+      color: #4a2c00;
+      border: 1px solid #f9a825;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* ===== GRID 2-COL ===== */
+    .grid2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 14px 0;
+    }
+    @media(max-width:640px){ .grid2 { grid-template-columns: 1fr; } }
+
+    /* ===== MINI CARD ===== */
+    .mini-card {
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+      margin-bottom: 10px;
+    }
+    .mc-blue   { background: #e8eaf6; border-right: 3px solid #3949ab; }
+    .mc-green  { background: #e8f5e9; border-right: 3px solid #388e3c; }
+    .mc-red    { background: #ffebee; border-right: 3px solid #e53935; }
+    .mc-purple { background: #f3e5f5; border-right: 3px solid #8e24aa; }
+    .mc-orange { background: #fff3e0; border-right: 3px solid #f4511e; }
+    .mc-teal   { background: #e0f7fa; border-right: 3px solid #00838f; }
+    .mini-card h5 { font-weight: 700; margin-bottom: 8px; font-size: 14px; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--primary);
+      color: rgba(255,255,255,0.85);
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+      margin-top: 60px;
+    }
+
+    /* ===== KEY-VALUE ROW (iOS/Safari Safe Inline Style) ===== */
+    .kv-row {
+      display: block !important;
+      padding: 8px 0;
+      font-size: 14px;
+      border-bottom: 1px dotted #e0e4f8;
+      line-height: 1.8;
+    }
+    .kv-row:last-child { border-bottom: none; }
+    .kv-key {
+      font-weight: 700;
+      color: var(--secondary);
+      display: inline !important;
+      white-space: normal !important;
+      min-width: auto !important;
+      margin-left: 6px;
+    }
+    .kv-value {
+      color: var(--text);
+      display: inline !important;
+    }
+
+    strong.em { color: #b71c1c; }
+    strong.em2 { color: #1565c0; }
+    strong.em3 { color: #2e7d32; }
+    strong.em4 { color: #6a1b9a; }
+
+    /* ===== SAFARI/IOS LINE BREAK FIX SYSTEM ===== */
+    .li-content {
+      flex: 1;
+      display: inline;
+      line-height: 1.8;
+      color: var(--text);
+    }
+
+    /* ===== سیستم تعاملی یادداشت‌های درون‌متنی مینیاتوری ===== */
+    .note-marker {
+      background-color: #ffd54f !important;
+      border: 1px solid #ffb300 !important;
+      color: #000 !important;
+      border-radius: 4px !important;
+      cursor: pointer !important;
+      padding: 1px 4px !important;
+      margin: 0 3px !important;
+      font-size: 11px !important;
+      user-select: none !important;
+      display: inline-block !important;
+      vertical-align: middle !important;
+      font-weight: bold !important;
+      position: relative;
+      animation: notePulse 2s infinite;
+    }
+    @keyframes notePulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+
+    /* کدهای CSS خالص جهت سازگاری و نمایش یادداشت در نمایشگر فایل آفلاین iOS */
+    .note-tooltip {
+      display: none;
+      position: absolute;
+      bottom: 125%;
+      right: 0;
+      background: #37474f;
+      color: #ffffff;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      min-width: 180px;
+      max-width: 250px;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+      white-space: normal;
+      line-height: 1.5;
+      font-weight: normal;
+      text-align: right;
+    }
+    .note-marker:hover .note-tooltip, .note-marker:active .note-tooltip {
+      display: block !important;
+    }
+
+    /* ===== ساختار پنجره مودال مدیریت یادداشت‌ها ===== */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(26, 35, 126, 0.5);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 10000;
+      direction: rtl;
+    }
+    .modal-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      border-top: 5px solid var(--primary);
+    }
+    .modal-card h4 {
+      margin-bottom: 14px;
+      color: var(--primary);
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .modal-textarea {
+      width: 100%;
+      height: 120px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      resize: none;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      font-size: 13px;
+    }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-danger { background: var(--red); color: white; }
+    .btn-secondary { background: #eceff1; color: #37474f; }
+
+    /* ===== نوار ابزار تعاملی انتهای صفحه ===== */
+    #highlight-panel {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+      border-radius: 50px;
+      padding: 10px 20px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 2px solid var(--primary);
+      direction: rtl;
+      width: max-content;
+      max-width: 95%;
+    }
+    #highlight-panel span {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .hl-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    .hl-btn:hover { transform: scale(1.15); }
+    .hl-btn-yellow { background-color: #fff59d; }
+    .hl-btn-green  { background-color: #c8e6c9; }
+    .hl-btn-blue   { background-color: #bbdefb; }
+    .hl-btn-pink   { background-color: #f8bbd0; }
+    .panel-action-btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .panel-action-btn-red { background: var(--red); }
+  </style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="badge">کورس خون - جلسه 6</div>
+  <h1>اختلالات انعقادی ارثی (هموفیلی و سایر کمبودها)</h1>
+  <h2>بررسی جامع پاتوفیزیولوژی، تظاهرات بالینی، رویکردهای درمانی و محاسبات دوزاژ فاکتورها</h2>
+  <div class="meta">
+    <div class="meta-item">جلسه: <span>6</span></div>
+    <div class="meta-item">نویسنده: <span>احمدرضا عبداللهی پور</span></div>
+    <div class="meta-item">برای دریافت فایل های بیشتر به بات تلگرامی مراجعه کنید
+                        
+<a href="https://t.me/Medical_house_bot" target="_blank" style="
+    display: inline-block;
+    padding: 5px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;">
+    🤖 شروع گفتگو با بات
+</a></div>
+  </div>
+</div>
+
+<div class="toc">
+  <h3>📋 فهرست مطالب</h3>
+  <ol>
+    <li><a href="#sec-intro">۱. مقدمه و پاتوژنز اختلالات انعقادی ارثی</a></li>
+    <li><a href="#sec-hemophilias">۲. هموفیلی A و B (ژنتیک، شدت بالینی و تظاهرات)</a></li>
+    <li><a href="#sec-clinical">۳. علائم بالینی و عوارض اسکلتی-عضلانی</a></li>
+    <li><a href="#sec-treatment">۴. فرآیند درمان و محاسبات فرمولی دوزاژ فاکتورها</a></li>
+    <li><a href="#sec-inhibitors">۵. مهارکننده‌ها (Inhibitors) و مدیریت درمانی آن‌ها</a></li>
+    <li><a href="#sec-complications">۶. سایر عوارض، بیماری‌های همراه و پروتکل بارداری</a></li>
+    <li><a href="#sec-rare">۷. هموفیلی C (کمبود فاکتور XI) و سایر کمبودهای نادر</a></li>
+  </ol>
+</div>
+
+<div class="main">
+
+  <!-- ===================== SECTION 1 ===================== -->
+  <div id="sec-intro" class="section-header sh-blue">
+    <div class="icon">🔵</div>
+    <span>۱. مقدمه و پاتوژنز اختلالات انعقادی ارثی</span>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h4>پاتوفیزیولوژی کلی اختلالات انعقادی ارثی</h4>
+    <p>
+      اختلالات انعقادی معمولاً منشأ ارثی داشته و منجر به خون‌ریزی‌های دوره‌ای و متناوب (<strong class="em2">episodic</strong>) به‌ویژه در مفاصل، عضلات و فضاهای بسته در فرد می‌شوند. این خون‌ریزی‌ها می‌توانند به صورت کاملاً خودبه‌خودی رخ داده یا متعاقب یک ضربه و ترومای فیزیکی ایجاد گردند.
+    </p>
+
+    <div class="infobox ib-blue">
+      <span class="ib-icon">ℹ️</span>
+      <div>
+        شایع‌ترین اختلالات انعقادی ارثی سیستم هموستاز ثانویه، هموفیلی‌ها هستند. این اختلالات ارثی دارای الگوی وراثت وابسته به کروموزوم X بوده و پاتوژنز آن‌ها با مهار ساخت یا نقص در کارکرد فاکتورهای مسیر داخلی انعقاد مرتبط است.
+      </div>
+    </div>
+
+    <h4>دسته‌بندی فاکتورهای انعقادی بر اساس الگوی وراثت</h4>
+    <ul class="list-styled green">
+      <li><span class="li-content"><strong>کمبودهای وابسته به کروموزوم X:</strong> شامل هموفیلی A (کمبود فاکتور ۸ یا VIII) و هموفیلی B (کمبود فاکتور ۹ یا IX). این موارد شایع‌ترین اختلالات ارثی هموستاز ثانویه هستند.</span></li>
+      <li><span class="li-content"><strong>کمبودهای اتوزومال (بسیار نادر):</strong> شامل کمبود فاکتور II (پروترومبین)، فاکتور V، فاکتور VII، فاکتور X، فاکتور XI، فاکتور XIII و فیبرینوژن. این دسته از اختلالات معمولاً به صورت اتوزومال مغلوب به ارث رسیده و بروز آن‌ها در جمعیت عمومی بسیار نادر است.</span></li>
+    </ul>
+
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>پدیده واکنش ایمونولوژیک (Alloantibody):</strong> هنگامی که بدن با کمبود ذاتی یک فاکتور مواجه است، برای جبران کمبود، ناچار به استفاده از فاکتورهای جایگزین تزریقی هستیم. در این حالت، سیستم ایمنی بدن ممکن است علیه فاکتور خارجی اقدام به ساختن آنتی‌بادی‌های خنثی‌کننده یا <strong>Alloantibody</strong> کند. این آنتی‌بادی‌ها مهارکننده‌های فعالی هستند که برای فاکتورهای ۸ و ۹ و حتی به ندرت فاکتور ۱۱ منجر به کمبود ثانویه و شدیدتر فاکتور شده و ریسک خون‌ریزی را بسیار بالا می‌برند.
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 2 ===================== -->
+  <div id="sec-hemophilias" class="section-header sh-indigo">
+    <div class="icon">🧬</div>
+    <span>۲. هموفیلی A و B (ژنتیک، شدت بالینی و تظاهرات)</span>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <h4>ژنتیک و پاتوژنز مولکولی هموفیلی‌ها</h4>
+    <p>
+      هموفیلی‌ها اختلالاتی وابسته به کروموزوم X هستند. موتاسیون در ژن <strong class="em2">F8</strong> باعث بروز هموفیلی A و موتاسیون در ژن <strong class="em2">F9</strong> باعث بروز هموفیلی B می‌شود.
+    </p>
+
+    <div class="grid2">
+      <div class="mini-card mc-blue">
+        <h5>جهش‌های خودبه‌خودی (De Novo)</h5>
+        <p>
+          از نظر سابقه فامیلی، حدود <strong class="em">۳۰ درصد موارد</strong> این کمبودها و موتاسیون‌ها می‌توانند بدون هیچ‌گونه سابقه فامیلی قبلی در افراد ایجاد شوند که ناشی از جهش‌های جدید است. در ۸۰ درصد این موارد، اولین جهش در تخمک‌های مادر رخ داده و سپس به فرزند پسر او منتقل شده است.
+        </p>
+      </div>
+      <div class="mini-card mc-green">
+        <h5>شیوع و محدودیت جنسی</h5>
+        <p>
+          تقریباً ۱ مرد از هر ۱۰,۰۰۰ مرد دنیا مبتلا به هموفیلی A است که این میزان نزدیک به ۸۰ درصد کل موارد هموفیلی را در بر می‌گیرد. به دلیل وابستگی این بیماری به کروموزوم X مغلوب، ابتلای بالینی تقریباً محدود به مردان خواهد بود و خانم‌ها با داشتن یک ژن جهش‌یافته (Single mutation)، ناقل بدون علامت خواهند بود.
+        </p>
+      </div>
+    </div>
+
+    <h4>تقسیم‌بندی شدت بیماری بر اساس سطح فاکتور پلاسما</h4>
+    <p>
+      از نظر بالینی، هموفیلی A و B کاملاً شبیه به یکدیگر بوده و از روی علائم بالینی قابل افتراق نیستند. شدت بیماری معمولاً بر اساس میزان فعالیت و درصد کمبود فاکتور مربوطه سنجیده می‌شود:
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>شدت بیماری</th>
+            <th>میزان سطح فعالیت فاکتور پایه در پلاسما</th>
+            <th>تظاهرات بالینی و الگوهای خون‌ریزی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="tag tag-red">شدید (Severe)</span></td>
+            <td>کمتر از ۱ درصد (&lt; 1%)</td>
+            <td>خون‌ریزی‌های مکرر خودبه‌خودی (Spontaneous) به ویژه در مفاصل و عضلات بدون تروما</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-orange">متوسط (Moderate)</span></td>
+            <td>۱ تا ۵ درصد (1-5%)</td>
+            <td>خون‌ریزی متعاقب تروماها و ضربه‌های خفیف؛ به ندرت به صورت خودبه‌خودی رخ می‌دهد</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-yellow">خفیف (Mild)</span></td>
+            <td>۶ تا ۳۰ درصد (6-30%)</td>
+            <td>خون‌ریزی صرفاً متعاقب جراحی‌های ماژور، آسیب‌های بسیار شدید فیزیکی یا کشیدن دندان</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="infobox ib-red">
+      <span class="ib-icon">🚨</span>
+      <div>
+        <strong>نکته تشخیصی بسیار مهم آزمایشگاهی:</strong> اگر میزان فعالیت فاکتورهای ۸ و ۹ بیشتر از ۲۵ درصد باشد، عملاً در تست‌های انعقادی روتین آزمایشگاهی قابل تشخیص و افتراق نخواهند بود، مگر اینکه سطح دقیق این فاکتورها را به طور مستقیم در آزمایش‌های تخصصی (Factor Assay) بررسی و چک کرده باشیم.
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 3 ===================== -->
+  <div id="sec-clinical" class="section-header sh-teal">
+    <div class="icon">🩸</div>
+    <span>۳. علائم بالینی و عوارض اسکلتی-عضلانی</span>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h4>تظاهرات بالینی هموفیلی متوسط تا شدید</h4>
+    <p>
+      در موارد شدید و متوسط، خون‌ریزی‌ها معمولاً در اثر کوچک‌ترین ضربه‌ها و حتی به صورت کاملاً خودبه‌خودی رخ می‌دهند. شایع‌ترین تظاهر بالینی شامل خون‌ریزی در مفاصل (<strong class="em">hemarthrosis</strong>)، بافت‌های نرم و عضلات است.
+    </p>
+
+    <div class="mini-card mc-teal">
+      <h5>یافته‌های تشخیصی آزمایشگاهی</h5>
+      <p>
+        به صورت تیپیک، در تست‌های انعقادی روتین درخواستی برای بیمار هموفیلی، شاهد یک <strong>PTT طولانی‌شده‌ی ایزوله (Isolated Prolonged PTT)</strong> هستیم، در حالی که زمان PT و تعداد پلاکت‌ها کاملاً نرمال است. در صورتی که بیماری با خون‌ریزی فعال مراجعه کند و PTT طولانی داشته باشد، حتماً باید سطح فعالیت فاکتورهای ۸ و ۹ سنجیده شود. همچنین در ابتدای تشخیص، سطح سایر فاکتورها نیز باید بررسی شود تا احتمال کمبود همزمان فاکتورهای دیگر رد گردد.
+      </p>
+    </div>
+
+    <h4>سیر پیشرفت بیماری از نوزادی تا کودکی</h4>
+    <p>
+      نوزادانی که دچار کمبود شدید فاکتور هستند، ممکن است در همان بدو تولد یا حین زایمان دچار عوارض شدید خون‌ریزی‌دهنده شوند؛ از جمله خون‌ریزی‌های داخل جمجمه (<strong class="em2">intracranial hemorrhage</strong>) به‌ویژه در مواردی که زایمان با ابزارهای کمکی نظیر ساکشن انجام می‌شود. ایجاد هماتوم‌های سفالیک شدید و خون‌ریزی‌های طولانی‌مدت پس از ختنه از علائم اولیه نوزادی است. 
+      با بزرگ‌تر شدن کودک و شروع راه رفتن (که با ضربه‌ها و زمین خوردن‌های مکرر همراه است)، علائم خون‌ریزی‌های مکرر و متعدد ظاهر می‌شود.
+    </p>
+
+    <ul class="list-styled red">
+      <li><span class="li-content"><strong>مفاصل در معرض آسیب (Vulnerable Joints):</strong> مفاصل زانو، آرنج، مچ پا، شانه و مفصل ران (Hip) بیشترین آسیب را می‌بینند.</span></li>
+      <li><span class="li-content"><strong>همارتروز حاد:</strong> بسیار دردناک بوده و با تورم موضعی، گرمی و قرمزی شدید همراه است. کودک برای کاهش درد، اندام را در یک وضعیت خاص خم‌شده ثابت نگه می‌دارد. این حالت ثابت (<strong class="em">position fix</strong>) در صورت عدم درمان سریع منجر به انقباض و کوتاهی ماهیچه‌ها و عضلات و ایجاد ناتوانی‌های شدید ارتوپدی (موربیدیتی ارتوپدیک) می‌شود.</span></li>
+      <li><span class="li-content"><strong>همارتروز مزمن و سینوویت:</strong> تکرار خون‌ریزی‌ها در مفاصل به صورت مزمن (<strong class="em2">chronic hemarthroses</strong>) با افزایش ضخامت سینوویوم و ایجاد التهاب مزمن سینوویال (<strong class="em2">synovitis</strong>) همراه است که منجر به تخریب کامل غضروف مفصلی می‌شود.</span></li>
+      <li><span class="li-content"><strong>مفصل هدف (Target Joint):</strong> به مفاصلی که به طور مکرر و پی‌درپی دچار خون‌ریزی شده و آسیب و التهاب مداوم دارند، مفصل هدف می‌گویند. این مفاصل در طویل‌مدت کاندید عمل‌های جراحی درمانی ارتوپدی خواهند بود.</span></li>
+      <li><span class="li-content"><strong>هماتوم‌های عضلانی و سندرم کمپارتمان:</strong> تشکیل هماتوم در داخل عضلات بسیار حائز اهمیت است. هماتوم‌ها ممکن است در فضاهای بسته کمپارتمانی رخ داده و منجر به بروز سندرم کمپارتمان (<strong class="em">compartment syndrome</strong>) شوند. فشار ناشی از هماتوم باعث آسیب شدید به شریان‌ها، وریدها و اعصاب داخل کمپارتمان شده و منجر به آتروفی عضله و از دست رفتن کارکرد اندام می‌گردد.</span></li>
+    </ul>
+
+    <div class="infobox ib-red">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>خون‌ریزی‌های تهدیدکننده حیات (Life-threatening):</strong> شامل خون‌ریزی در نواحی اوروفارنژیال (خطر انسداد راه هوایی)، خون‌ریزی‌های داخل شکمی و پشت صفاقی (<strong class="em2">retroperitoneum</strong>) و خون‌ریزی‌های داخل مغزی (CNS) هستند که اقدامات اورژانسی جهت درمان را ایجاب می‌کنند. در ناحیه رتروپریتوئن، خون‌ریزی ممکن است تبدیل به توده بزرگی به نام سندرم شبه‌تومور (<strong class="em">pseudo tumor syndrome</strong>) شود که با فشار بر عصب فمورال منجر به اختلال حرکتی اندام تحتانی می‌گردد. همچنین خون‌ریزی‌های کلیوی به صورت هماچوری ممکن است سبب تشکیل لخته و انسداد مجاری ادراری-تناسلی (<strong class="em2">genitourinary</strong>) و آسیب حاد کلیه شوند.
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 4 ===================== -->
+  <div id="sec-treatment" class="section-header sh-orange">
+    <div class="icon">💊</div>
+    <span>۴. فرآیند درمان و محاسبات فرمولی دوزاژ فاکتورها</span>
+  </div>
+
+  <div class="subsection sub-orange">
+    <h4>سیر تاریخی درمان هموفیلی</h4>
+    <p>
+      بیماران هموفیلی در صورت عدم دریافت درمان مناسب، دچار ناتوانی‌های شدید حرکتی، موربیدیتی‌های ارتوپدی و افزایش چشمگیر مورتالیتی می‌شوند. در سال ۱۹۶۰ با کشف روش استخراج کرایوپرسیپیتیت (<strong class="em3">cryoprecipitate</strong>) از پلاسما که حاوی فاکتور ۸، ۱۳، فیبرینوژن و فاکتور ون‌ویلبراند است، درمان هموفیلی A پیشرفت بزرگی کرد. برای هموفیلی B از پلاسما استفاده می‌شد که به دلیل حجم زیاد تزریق، همواره با ریسک Overload حجم مواجه بود. امروزه فاکتورهای انعقادی خالص به روش نوترکیب یا از خون استخراج می‌شوند و در دسترس هستند.
+    </p>
+
+    <h4>پروتکل‌های درمانی هموفیلی</h4>
+    <ul class="list-styled orange">
+      <li><span class="li-content"><strong>روش پیشگیرانه و بدون علامت (Prophylactic):</strong> تزریق منظم فاکتور در فواصل زمانی مشخص برای جلوگیری از خون‌ریزی.</span></li>
+      <li><span class="li-content"><strong>روش مواجهه‌ای (On-Demand):</strong> انتظار برای وقوع تروما یا علائم اولیه خون‌ریزی و سپس تزریق سریع فاکتور.</span></li>
+    </ul>
+
+    <p>
+      در روش پیشگیری اولیه (<strong class="em2">Primary Prophylaxis</strong>) معمولاً برای بیمارانی با سطح فاکتور زیر ۱٪، تزریق منظم فاکتور (مثلاً ۲ بار در هفته برای فاکتور ۹ و ۳ بار در هفته برای فاکتور ۸) انجام می‌شود. در حال حاضر حدود ۵۱٪ کودکان زیر ۶ سال در برخی کشورها این پروتکل استاندارد را دریافت می‌کنند تا بدون عارضه مفصلی به سن بلوغ برسند. 
+      علت فواصل ۲ تا ۳ روزه تزریق این است که هموستاز اولیه می‌تواند روند خون‌ریزی را تا ۳ روز متوقف سازد و تزریق فاکتور در این بازه باعث تثبیت لخته فیبرینی می‌شود. عیب این روش هزینه بالا، نیاز به رگ‌گیری مکرر در کودکان و احتمال ساخت مهارکننده (Inhibitor) است.
+      در روش مواجهه‌ای (On-Demand)، در صورت بروز ضربه یا کوچک‌ترین احساس درد در مفصل، باید فاکتور سریعاً تجویز شود و از داروهای آسیب‌رسان به هموستاز اولیه نظیر آسپرین خودداری گردد.
+    </p>
+
+    <h4>فرمول‌های طلایی محاسبه دوز فاکتورهای ۸ و ۹</h4>
+    <div class="grid2">
+      <div class="mini-card mc-blue">
+        <h5>فرمول دوز فاکتور ۸ (Hemophilia A)</h5>
+        <p>هر واحد فاکتور ۸ به ازای هر کیلوگرم وزن، سطح فاکتور پلاسما را به میزان <strong>۲ درصد</strong> بالا می‌برد. نیمه‌عمر فاکتور ۸ کوتاه است (بین ۸ تا ۱۲ ساعت)، لذا در خون‌ریزی‌های شدید باید دوز را هر ۱۲ ساعت تکرار کرد.</p>
+        <div style="direction: ltr; text-align: center; font-weight: bold; margin: 10px 0; font-family: monospace; font-size: 14px; background: #1a237e; color: #fff; padding: 10px; border-radius: 8px;">
+          FVIII dose (IU) = (Target FVIII % - Baseline FVIII %) * Body Weight (kg) * 0.5
+        </div>
+        <p><strong>مثال ۱:</strong> برای افزایش فاکتور به ۵۰٪ در بیمار خفیف با سطح پایه ۲۰٪: (۵۰ - ۲۰) * وزن * ۰.۵ = ۱۵ * وزن بدن (تجویز هر ۱۲ ساعت).</p>
+        <p><strong>مثال ۲ (اورژانسی):</strong> برای افزایش فاکتور به ۱۰۰٪ در یک بیمار شدید ۷۰ کیلوگرمی (سطح پایه زیر ۱٪ فرض بر صفر): ۱۰۰ * ۷۰ * ۰.۵ = ۳۵۰۰ واحد فاکتور ۸ (هر ۱۲ ساعت تکرار شود).</p>
+      </div>
+
+      <div class="mini-card mc-purple">
+        <h5>فرمول دوز فاکتور ۹ (Hemophilia B)</h5>
+        <p>هر واحد فاکتور ۹ به ازای هر کیلوگرم وزن، سطح فاکتور پلاسما را به میزان <strong>۱ درصد</strong> بالا می‌برد. نیمه‌عمر فاکتور ۹ طولانی‌تر است (حدود ۲۴ ساعت)، لذا تزریق آن به صورت روزانه (یک بار در روز) انجام می‌شود.</p>
+        <div style="direction: ltr; text-align: center; font-weight: bold; margin: 10px 0; font-family: monospace; font-size: 14px; background: #4a148c; color: #fff; padding: 10px; border-radius: 8px;">
+          FIX dose (IU) = (Target FIX % - Baseline FIX %) * Body Weight (kg) * 1.0
+        </div>
+        <p><strong>مثال:</strong> برای افزایش فاکتور ۹ به ۱۰۰٪ در یک بیمار شدید ۷۰ کیلوگرمی (سطح پایه صفر): ۱۰۰ * ۷۰ * ۱.۰ = ۷۰۰۰ واحد فاکتور ۹ (تزریق یک بار در روز).</p>
+      </div>
+    </div>
+
+    <div class="infobox ib-blue">
+      <span class="ib-icon">ℹ️</span>
+      <div>
+        در صورت عدم دسترسی به فاکتور ۸ خالص، می‌توان از کرایوپرسیپیتیت استفاده کرد که تقریباً حاوی <strong>۸۰ واحد فاکتور ۸ فعال</strong> در هر کیسه است.
+      </div>
+    </div>
+
+    <h4>سطوح هدف فاکتور در سناریوهای مختلف خون‌ریزی</h4>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>نوع و سناریوی خون‌ریزی</th>
+            <th>سطح هدف فاکتور (%)</th>
+            <th>پروتکل درمانی و مدت زمان نگهداشت درمان</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>خون‌ریزی خفیف (همارتروز ساده بدون عارضه یا هماتوم سطحی)</strong></td>
+            <td>۳۰٪ تا ۵۰٪</td>
+            <td>غالباً با یک نوبت تزریق فاکتور کنترل می‌شود.</td>
+          </tr>
+          <tr>
+            <td><strong>همارتروز شدید / مفصل هدف آسیب‌دیده / تروما</strong></td>
+            <td>۳۰٪ تا ۵۰٪ اولیه</td>
+            <td>حفظ سطح فاکتور در محدوده ۱۵٪ تا ۲۵٪ (سطح نگهدارنده) برای ۲ تا ۳ روز بعد.</td>
+          </tr>
+          <tr>
+            <td><strong>هماتوم‌های عضلانی عمیق و بزرگ یا خون‌ریزی‌های شدید عضلانی</strong></td>
+            <td>۵۰٪</td>
+            <td>حفظ دوز فاکتور برای حداقل ۱ هفته الی ۱۰ روز متوالی.</td>
+          </tr>
+          <tr>
+            <td><strong>خون‌ریزی‌های تهدیدکننده حیات (CNS، اوروفارنکس، رتروپریتوئن)</strong></td>
+            <td>۵۰٪ تا ۱۰۰٪</td>
+            <td>نیاز به پایش مداوم و حفظ فاکتور در سطح بالا به مدت ۷ تا ۱۰ روز به صورت اورژانسی.</td>
+          </tr>
+          <tr>
+            <td><strong>اقدامات جراحی بزرگ و سنگین</strong></td>
+            <td>۱۰۰٪ پیش از جراحی</td>
+            <td>حفظ سطح فاکتور در محدوده بالا برای ۷ تا ۱۰ روز پس از عمل (در جراحی‌های مغزی حتماً سطح ۱۰۰٪ حفظ شود).</td>
+          </tr>
+          <tr>
+            <td><strong>اقدامات دندان‌پزشکی و جراحی‌های دهانی سبک</strong></td>
+            <td>۳۰٪ تا ۵۰٪</td>
+            <td>مدت زمان درمان ۱ تا ۳ روز، معمولاً به همراه درمان کمکی آنتی‌فیبرینولیتیک.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>درمان‌های دارویی غیرفاکتوری و کمکی</h4>
+    <ul class="list-styled orange">
+      <li><span class="li-content"><strong>دسموپرسین (DDAVP):</strong> این دارو باعث آزادسازی فاکتور ۸ و فاکتور ون‌ویلبراند از سلول‌های اندوتلیال عروق می‌شود (بر روی فاکتور ۹ اثری ندارد). سطح فاکتور ۸ را ۲ تا ۳ برابر افزایش می‌دهد (۳۰ تا ۶۰ دقیقه پس از تزریق یا اسپری بینی). به علت پدیده تاکی‌فیلاکسی (<strong class="em2">tachyphylaxis</strong>) ناشی از تخلیه ذخایر، بیش از ۳ بار متوالی کارایی ندارد. قبل از مصرف باید پاسخ بیمار به آن تست شود. این دارو در هموفیلی شدید به علت فقدان ذخیره فاکتور فاقد کاربرد است.</span></li>
+      <li><span class="li-content"><strong>آنتی‌فیبرینولیتیک‌ها (آمینوکاپروئیک اسید EACA و ترانکسامیک اسید):</strong> با مهار حل شدن لخته به کنترل خون‌ریزی کمک می‌کنند (ترانکسامیک اسید با دوز 25 mg/kg چهار بار در روز برای ۱ هفته). بسیار مفید در خون‌ریزی‌های دهانی و لثه.</span></li>
+    </ul>
+
+    <div class="infobox ib-red">
+      <span class="ib-icon">🚫</span>
+      <div>
+        <strong>کنترااندیکاسیون مطلق آنتی‌فیبرینولیتیک‌ها:</strong> استفاده از داروهای آنتی‌فیبرینولیتیک در بیماران مبتلا به هماچوری و خون‌ریزی مجاری ادراری فوقانی کاملاً ممنوع است؛ زیرا تشکیل لخته‌های سفت در حالب می‌تواند منجر به انسداد مجرا و نارسایی حاد کلیه شود.
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 5 ===================== -->
+  <div id="sec-inhibitors" class="section-header sh-purple">
+    <div class="icon">⚠️</div>
+    <span>۵. مهارکننده‌ها (Inhibitors) و مدیریت درمانی آن‌ها</span>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h4>پاتوژنز و عارضه ساخت مهارکننده (Inhibitor)</h4>
+    <p>
+      یکی از مهم‌ترین و جدی‌ترین عوارض درمان هموفیلی، تولید آنتی‌بادی‌های خنثی‌کننده علیه فاکتورهای تزریقی است. سیستم ایمنی بدن بیمار فاکتور تزریقی را غیرخودی دانسته و علیه آن آلوآنتی‌بادی (<strong class="em2">alloantibody</strong>) یا مهارکننده می‌سازد. این عارضه در ۳۰٪ بیماران مبتلا به هموفیلی A شدید، تا ۱۰٪ در بیماران غیرشدید و تنها ۳ تا ۵ درصد بیماران هموفیلی B رخ می‌دهد. 
+      بالینی‌ترین زنگ خطر بروز مهارکننده، بی‌اثری دوزهای همیشگی فاکتور و نیاز به افزایش مکرر دوز برای کنترل خون‌ریزی است. غربالگری سالانه مهارکننده‌ها الزامی است.
+    </p>
+
+    <div class="mini-card mc-purple">
+      <h5>واحد سنجش بتسدا (Bethesda Unit - BU)</h5>
+      <div class="kv-row">
+        <span class="kv-key">پاسخ‌دهنده‌های پایین (Low Responders - زیر ۵ BU):</span>
+        <span class="kv-value">غلظت مهارکننده پایین است و با تزریق دوزهای بالاتر فاکتور ۸ (مثلاً ۵۰ تا ۱۰۰ واحد بر کیلوگرم) می‌توان اثر مهارکننده را خنثی کرد و به کنترل خون‌ریزی رسید.</span>
+      </div>
+      <div class="kv-row">
+        <span class="kv-key">پاسخ‌دهنده‌های بالا (High Responders - بالای ۵ BU):</span>
+        <span class="kv-value">غلظت مهارکننده بالا است و فاکتور ۸ دیگر هیچ اثری ندارد. باید از فرآورده‌های میان‌بر یا Bypassing Agents استفاده کرد.</span>
+      </div>
+    </div>
+
+    <h4>رویکرد درمانی در بیماران با مهارکننده بالا</h4>
+    <ul class="list-styled purple">
+      <li><span class="li-content"><strong>عوامل میان‌بر (Bypassing Agents):</strong> شامل فاکتور هفت فعال نوترکیب (rFVIIa) یا کنسانتره کمپلکس پروترومبین فعال (aPCC) هستند که با میان‌بر زدن مسیر داخلی، لخته را ایجاد می‌کنند. گاهی نیز از فاکتور ۸ با منشأ غیرانسانی (پروسین/خوکی) استفاده می‌شود.</span></li>
+      <li><span class="li-content"><strong>فاکتور ۹ و خطر آنافیلاکسی:</strong> در بیماران هموفیلی B که مهارکننده فاکتور ۹ دارند، همواره خطر واکنش‌های شدید آلرژیک و آنافیلاکسی (<strong class="em">anaphylactic reaction</strong>) حین درمان وجود دارد که پایش دقیق را می‌طلبد.</span></li>
+      <li><span class="li-content"><strong>القای تحمل ایمنی (Immune Tolerance Induction - ITI):</strong> تزریق روزانه و مستمر دوزهای فاکتور به مدت چندین ماه یا سال برای عادت دادن سیستم ایمنی به فاکتور. موفقیت این روش حدود ۶۰٪ است. ترکیب این روش با داروی ریتوکسیماب (<strong class="em2">Rituximab</strong> - ضد CD20) بسیار مؤثر است.</span></li>
+    </ul>
+  </div>
+
+  <!-- ===================== SECTION 6 ===================== -->
+  <div id="sec-complications" class="section-header sh-pink">
+    <div class="icon">🧬</div>
+    <span>۶. سایر عوارض، بیماری‌های همراه و پروتکل بارداری</span>
+  </div>
+
+  <div class="subsection sub-pink">
+    <h4>عوارض ویروسی انتقال خون در گذشته</h4>
+    <p>
+      بیمارانی که پیش از سال‌های ۱۹۸۰-۸۱ فرآورده‌های خونی آلوده دریافت می‌کردند، در معرض عفونت‌های شدید HIV و هپاتیت C قرار داشتند (در ایران منجر به پرونده قضایی معروف خون‌های آلوده شد). این بیماران امروزه با عوارض سیروز، سرطان‌های کبد و ایدز مواجه هستند. اما از سال ۱۹۸۵ با ابداع روش‌های ویروس‌زدایی پلاسما، متولدین پس از این سال فاکتورهایی با ضریب ایمنی بسیار بالا دریافت می‌کنند. امروزه امید به زندگی این بیماران با کنترل مناسب به ۶۵ سال افزایش یافته است.
+    </p>
+
+    <div class="infobox ib-green">
+      <span class="ib-icon">💡</span>
+      <div>
+        <strong>نکته جالب بالینی پیوند کبد:</strong> از آنجا که بخش اصلی فاکتور ۸ در سلول‌های اندوتلیال کبد (و نه هپاتوسیت‌ها) ساخته می‌شود، بیمارانی که به دلیل سیروز نیازمند پیوند کبد می‌شوند، پس از انجام پیوند، بیماری هموفیلی آن‌ها نیز به طور کامل درمان و شفا می‌یابد.
+      </div>
+    </div>
+
+    <h4>بیماری‌های قلبی-عروقی و هموفیلی</h4>
+    <p>
+      به علت نقص در انعقاد، میزان ابتلا به بیماری‌های عروق کرونر (CAD) در این بیماران نسبت به جمعیت عادی کمتر است. با این حال فاکتورهای خطر نظیر سن، چاقی، کم‌تحرکی (ناشی از ترس از آسیب مفصلی)، فشار خون بالا و نارسایی کلیه می‌توانند ریسک قلبی-عروقی را افزایش دهند و باید پایش شوند.
+    </p>
+
+    <h4>پروتکل بارداری و زنان ناقل</h4>
+    <p>
+      زنان ناقل معمولاً علائم خون‌ریزی فعال ندارند. به علت پدیده لیونیزاسیون (<strong class="em2">lyonization</strong>)، سطح فاکتور ناقلین بین ۲۲٪ تا ۱۱۶٪ متغیر است. در طی بارداری، سطح فاکتورهای ۸ و ۹ به طور طبیعی ۲ تا ۳ برابر افزایش یافته و مشکل خون‌ریزی وجود ندارد. اما بلافاصله پس از اتمام بارداری و زایمان، سطح فاکتورها افت سریعی دارد و شانس خون‌ریزی به شدت بالا می‌رود. 
+      برای پیشگیری از خون‌ریزی، باید سطح فاکتور را برای ۳ روز در زایمان طبیعی و ۵ روز در زایمان سزارین در محدوده ۵۰٪ تا ۷۰٪ حفظ نمود. در موارد خفیف می‌توان از دسموپرسین یا آنتی‌فیبرینولیتیک‌ها استفاده کرد.
+    </p>
+  </div>
+
+  <!-- ===================== SECTION 7 ===================== -->
+  <div id="sec-rare" class="section-header sh-brown">
+    <div class="icon">🟤</div>
+    <span>۷. هموفیلی C (کمبود فاکتور XI) و سایر کمبودهای نادر</span>
+  </div>
+
+  <div class="subsection sub-brown">
+    <h4>هموفیلی C (کمبود فاکتور XI)</h4>
+    <p>
+      کمبود فاکتور ۱۱ که هموفیلی C نیز نامیده می‌شود، بسیار نادر است (۱ در میلیون). اما در برخی نژادها نظیر یهودیان عراقی و اشکنازی شیوع بالایی دارد (تا ۶٪ برای فرم هتروزیگوت و ۰.۱ تا ۰.۳ درصد برای فرم هموزیگوت علامت‌دار).
+    </p>
+
+    <div class="mini-card mc-teal">
+      <h5>یافته‌های آزمایشگاهی و سطوح فاکتور ۱۱</h5>
+      <div class="kv-row">
+        <span class="kv-key">سطح فاکتور ۱۱ نرمال:</span>
+        <span class="kv-value">بین ۷۰ تا ۱۵۰ U/dL در پلاسما</span>
+      </div>
+      <div class="kv-row">
+        <span class="kv-key">بیماران هتروزیگوت (کمبود متوسط):</span>
+        <span class="kv-value">بین ۲۰ تا ۷۰ U/dL</span>
+      </div>
+      <div class="kv-row">
+        <span class="kv-key">بیماران هموزیگوت (کمبود شدید):</span>
+        <span class="kv-value">کمتر از ۱ تا ۲۰ U/dL (سنتز ناچیز)</span>
+      </div>
+    </div>
+
+    <p>
+      اگر سطح فاکتور کمتر از ۱۰٪ باشد، خطر خون‌ریزی شدید وجود دارد. تظاهرات بالینی به صورت خون‌ریزی‌های مخاطی-پوستی (<strong class="em">mucocutaneous</strong>) نظیر کبودی (bruise)، خون‌ریزی لثه، خون‌دماغ (epistaxis)، هماچوری، منوراژی شدید در خانم‌ها و خون‌ریزی پس از تروما است. خون‌ریزی پس از عمل جراحی همواره رخ نمی‌دهد و بیشتر در نواحی با فعالیت فیبرینولیتیک بالا دیده می‌شود.
+    </p>
+    <p>
+      <strong>رویکرد درمانی:</strong> از آنجا که فاکتور ۱۱ نوترکیب در دسترس نیست، درمان اصلی تزریق FFP با دوز ۱۵ تا ۲۰ ml/kg است که سطح فاکتور را ۱۰ تا ۲۰ درصد افزایش می‌دهد. با توجه به نیمه‌عمر طولانی فاکتور ۱۱ (۴۰ تا ۷۰ ساعت)، تزریق یک روز در میان FFP کافی است. آنتی‌فیبرینولیتیک‌ها بسیار مفیدند اما در هماچوری و خون‌ریزی مثانه ممنوعیت مطلق دارند.
+    </p>
+
+    <h4>کمبود ارثی فاکتور VII</h4>
+    <p>
+      اختلال نادر اتوزومال مغلوب که مشخصه بارز آن <strong>افزایش ایزوله زمان PT با PTT کاملاً نرمال</strong> است. امروزه فاکتور ۷ فعال نوترکیب (rFVIIa) در دسترس است (در ناحیه اثر آنزیم مهارکننده دستکاری شده تا بقای بیشتری داشته باشد). به دلیل نیمه‌عمر بسیار کوتاه فاکتور ۷ در بدن، تزریق‌های آن باید به دفعات تکرار شود.
+    </p>
+
+    <div class="mini-card mc-orange">
+      <h5>اندیکاسیون‌های تجویز فاکتور ۷ فعال نوترکیب (rFVIIa)</h5>
+      <p>این فرآیند سیستم انعقاد را میان‌بر (Bypass) می‌زند و در موارد زیر کاربرد دارد:</p>
+      <ul class="list-styled orange">
+        <li><span class="li-content">کمبود ارثی فاکتور ۷</span></li>
+        <li><span class="li-content">بیماران هموفیلی A و B دارای مهارکننده (Inhibitor) فعال</span></li>
+        <li><span class="li-content">هموفیلی‌های اکتسابی</span></li>
+        <li><span class="li-content">بیماران مبتلا به ترومباستنی گلانزمن (<strong class="em2">Glanzmann’s thrombasthenia</strong>) که به علت اختلال تجمع پلاکتی و خطر آلوایمونیزاسیون ناشی از تزریق مکرر پلاکت، کاندید دریافت فاکتور ۷ نوترکیب جهت کنترل خون‌ریزی هستند.</span></li>
+      </ul>
+    </div>
+  </div>
+
+</div> <!-- END MAIN -->
+
+<!-- ===================== FOOTER ===================== -->
+<div class="footer">
+  <p>جزوه تعاملی اختلالات انعقادی ارثی - کورس خون</p>
+</div>
+
+<!-- ===== نوار شناور ابزار چند پلتفرمی ===== -->
+<div id="highlight-panel">
+  <span>🖍️ ابزار مطالعه:</span>
+  <button class="hl-btn hl-btn-yellow" onclick="applyColorHighlight('#fff59d')" title="زرد"></button>
+  <button class="hl-btn hl-btn-green" onclick="applyColorHighlight('#c8e6c9')" title="سبز"></button>
+  <button class="hl-btn hl-btn-blue" onclick="applyColorHighlight('#bbdefb')" title="آبی"></button>
+  <button class="hl-btn hl-btn-pink" onclick="applyColorHighlight('#f8bbd0')" title="صورتی"></button>
+  <button class="panel-action-btn" onclick="addNoteAtSelection()">📝 یادداشت</button>
+  <button class="panel-action-btn" onclick="viewAllNotes()">🔍 لیست یادداشت‌ها</button>
+  <button class="panel-action-btn panel-action-btn-red" onclick="clearSelectedHighlight()">❌ پاک‌کردن</button>
+  <button class="panel-action-btn" style="background:#2e7d32;" onclick="exportModifiedHTML()">📥 خروجی گرفتن از فایل</button>
+</div>
+
+<!-- پنجره مودال ثبت/ویرایش یادداشت -->
+<div class="modal-overlay" id="note-edit-modal">
+  <div class="modal-card">
+    <h4 id="modal-title">ثبت یادداشت جدید در این محل</h4>
+    <textarea class="modal-textarea" id="modal-note-input" placeholder="نکته مهم کلاسی خود را جهت مرور سریع بنویسید..."></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-primary" onclick="saveNoteChanges()">💾 ذخیره تغییرات</button>
+      <button class="btn btn-danger" id="btn-delete-note" onclick="deleteActiveNote()">❌ حذف یادداشت</button>
+      <button class="btn btn-secondary" onclick="closeNoteModal()">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<!-- پنجره مودال لیست همه‌ی یادداشت‌ها -->
+<div class="modal-overlay" id="all-notes-modal">
+  <div class="modal-card" style="max-height: 80%; overflow-y: auto; max-width: 600px;">
+    <h4>📋 تمام یادداشت‌های ثبت‌شده شما</h4>
+    <div id="all-notes-list" style="margin-bottom: 20px;">
+      <!-- لیست پویا به صورت خودکار پر خواهد شد -->
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" onclick="closeAllNotesModal()">بستن پنجره</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  const storageStateKey = "gi_blood_session1_interactive_state";
+  let savedRange = null; 
+  let activeMarker = null;
+
+  document.addEventListener("DOMContentLoaded", () => {
+    loadPageState();
+  });
+
+  function savePageState() {
+    const mainHTML = document.querySelector('.main').innerHTML;
+    localStorage.setItem(storageStateKey, mainHTML);
+  }
+
+  function loadPageState() {
+    const savedHTML = localStorage.getItem(storageStateKey);
+    if (savedHTML) {
+      document.querySelector('.main').innerHTML = savedHTML;
+    }
+  }
+
+  function applyColorHighlight(colorHex) {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا متنی از جزوه را با ماوس یا لمس طولانی انتخاب کنید.");
+      return;
+    }
+
+    const main = document.querySelector('.main');
+    const originalEditable = main.contentEditable;
+    
+    main.contentEditable = "true";
+    
+    try {
+      document.execCommand("styleWithCSS", false, true);
+      document.execCommand("backColor", false, colorHex);
+    } catch (e) {
+      console.error("خطای هایلایت:", e);
+    }
+    
+    main.contentEditable = originalEditable;
+    selection.removeAllRanges();
+    savePageState();
+  }
+
+  function clearSelectedHighlight() {
+    applyColorHighlight('transparent');
+  }
+
+  function addNoteAtSelection() {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا بخشی از متن را با کشیدن انگشت یا ماوس انتخاب کنید تا یادداشت به آنجا متصل شود.");
+      return;
+    }
+
+    savedRange = selection.getRangeAt(0).cloneRange();
+    
+    activeMarker = null; 
+    document.getElementById("modal-title").innerText = "ثبت یادداشت جدید در این محل";
+    document.getElementById("modal-note-input").value = "";
+    document.getElementById("btn-delete-note").style.display = "none";
+    document.getElementById("note-edit-modal").style.display = "flex";
+  }
+
+  function saveNoteChanges() {
+    const text = document.getElementById("modal-note-input").value.trim();
+    if (!text) {
+      alert("لطفاً متن یادداشت را وارد کنید.");
+      return;
+    }
+
+    if (activeMarker === null) {
+      if (savedRange) {
+        const marker = document.createElement("span");
+        marker.className = "note-marker";
+        marker.setAttribute("data-note", text);
+        marker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+        marker.contentEditable = "false";
+        
+        try {
+          savedRange.collapse(false);
+          savedRange.insertNode(marker);
+        } catch (e) {
+          console.error("Error inserting marker:", e);
+          alert("امکان درج یادداشت در این بخش به دلیل تداخل تگ‌ها وجود ندارد. لطفا متن ساده‌تری را انتخاب کنید.");
+        }
+        savedRange = null;
+      } else {
+        alert("محدوده متن انتخاب شده معتبر نیست. لطفاً مجدداً متن را انتخاب کنید.");
+        return;
+      }
+    } else {
+      activeMarker.setAttribute("data-note", text);
+      activeMarker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+    }
+
+    closeNoteModal();
+    savePageState();
+  }
+
+  function deleteActiveNote() {
+    if (activeMarker && confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      activeMarker.remove();
+      closeNoteModal();
+      savePageState();
+    }
+  }
+
+  function closeNoteModal() {
+    document.getElementById("note-edit-modal").style.display = "none";
+    activeMarker = null;
+    savedRange = null;
+  }
+
+  document.addEventListener("click", (e) => {
+    if (e.target.classList.contains("note-marker")) {
+      activeMarker = e.target;
+      const savedText = activeMarker.getAttribute("data-note") || "";
+      document.getElementById("modal-title").innerText = "مشاهده و ویرایش یادداشت";
+      document.getElementById("modal-note-input").value = savedText;
+      document.getElementById("btn-delete-note").style.display = "inline-block";
+      document.getElementById("note-edit-modal").style.display = "flex";
+    }
+  });
+
+  function viewAllNotes() {
+    const markers = document.querySelectorAll(".note-marker");
+    const listContainer = document.getElementById("all-notes-list");
+    listContainer.innerHTML = "";
+
+    if (markers.length === 0) {
+      listContainer.innerHTML = '<p style="text-align:center; color:var(--muted); font-size:14px; padding:20px 0;">هیچ یادداشتی در کل متن ثبت نشده است.</p>';
+      document.getElementById("all-notes-modal").style.display = "flex";
+      return;
+    }
+
+    markers.forEach((marker, index) => {
+      const noteText = marker.getAttribute("data-note") || "";
+      const context = marker.previousSibling ? marker.previousSibling.textContent.slice(-35) : "...";
+      
+      const card = document.createElement("div");
+      card.className = "mini-card mc-blue";
+      card.style.marginBottom = "12px";
+      card.innerHTML = `
+        <div style="font-size:11px; color:var(--muted); margin-bottom:5px;">یادداشت شماره ${index + 1} (متن مجاور: "...${escapeHTML(context)}")</div>
+        <div style="font-weight:bold; font-size:14px; line-height:1.6; white-space:pre-wrap; color:var(--text);">${escapeHTML(noteText)}</div>
+        <div style="margin-top:10px; display:flex; gap:8px;">
+          <button onclick="scrollToMarker(${index})" class="tag tag-blue" style="border:none; cursor:pointer; padding:4px 10px;">🔍 پرش به محل یادداشت</button>
+          <button onclick="deleteMarkerFromList(${index})" class="tag tag-red" style="border:none; cursor:pointer; padding:4px 10px;">❌ حذف</button>
+        </div>
+      `;
+      listContainer.appendChild(card);
+    });
+
+    document.getElementById("all-notes-modal").style.display = "flex";
+  }
+
+  window.scrollToMarker = function(index) {
+    const markers = document.querySelectorAll(".note-marker");
+    if (markers[index]) {
+      closeAllNotesModal();
+      markers[index].scrollIntoView({ behavior: "smooth", block: "center" });
+      
+      const originalBg = markers[index].style.backgroundColor;
+      markers[index].style.backgroundColor = "#ff5252";
+      markers[index].style.transform = "scale(1.4)";
+      
+      setTimeout(() => {
+        markers[index].style.backgroundColor = originalBg;
+        markers[index].style.transform = "scale(1)";
+      }, 1500);
+    }
+  };
+
+  window.deleteMarkerFromList = function(index) {
+    if (confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      const markers = document.querySelectorAll(".note-marker");
+      if (markers[index]) {
+        markers[index].remove();
+        savePageState();
+        viewAllNotes(); 
+      }
+    }
+  };
+
+  function exportModifiedHTML() {
+    const docClone = document.cloneNode(true);
+    const currentMainHTML = document.querySelector('.main').innerHTML;
+    docClone.querySelector('.main').innerHTML = currentMainHTML;
+    
+    const htmlString = '<!DOCTYPE html>\n' + docClone.documentElement.outerHTML;
+    
+    const blob = new Blob([htmlString], { type: "text/html;charset=utf-8" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "pharmacology_session1_interactive_output.html";
+    link.click();
+  }
+
+  function closeAllNotesModal() {
+    document.getElementById("all-notes-modal").style.display = "none";
+  }
+
+  function escapeHTML(str) {
+    return str.replace(/[&<>'"]/g, 
+      tag => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        "'": '&#39;',
+        '"': '&quot;'
+      }[tag] || tag)
+    );
+  }
+</script>
+</body>
+</html>
